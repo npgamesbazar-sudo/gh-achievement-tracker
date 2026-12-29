@@ -1,0 +1,12 @@
+{
+  "name": "gh-achievement-tracker",
+  "version": "0.1.0",
+  "description": "Reports progress toward GitHub profile achievements using the public GitHub API.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
