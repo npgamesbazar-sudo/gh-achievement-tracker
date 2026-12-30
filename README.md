@@ -7,6 +7,9 @@ current count, tier reached, next tier, and how many you still need.
 It uses the public GitHub API. Counts the API cannot verify are shown as
 unknown, not guessed, and counts you supply yourself are labelled manual.
 
+Live demo, no install and no token:
+https://npgamesbazar-sudo.github.io/gh-achievement-tracker/
+
 ## What it tracks
 
 | Achievement | What counts | Tiers |
