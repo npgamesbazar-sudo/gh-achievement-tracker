@@ -1,12 +1,1 @@
-{
-  "name": "gh-achievement-tracker",
-  "version": "0.1.0",
-  "description": "Reports progress toward GitHub profile achievements using the public GitHub API.",
-  "license": "MIT",
-  "scripts": {
-    "test": "node --test"
-  },
-  "engines": {
-    "node": ">=18"
-  }
-}
+{"bin":{"gh-achievement-tracker":"tracker.js"},"description":"Track GitHub profile achievements (Pull Shark, Galaxy Brain, Pair Extraordinaire, Starstruck) from the command line using the GitHub API","engines":{"node":">=18"},"keywords":["github","achievements","pull-shark","galaxy-brain","pair-extraordinaire","starstruck","profile","tracker","cli"],"license":"MIT","name":"gh-achievement-tracker","scripts":{"test":"node --test"},"version":"0.2.0"}
